@@ -1,0 +1,2 @@
+[console_scripts]
+skyglance = skyglance.cli:main

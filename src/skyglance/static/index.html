@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Skyglance</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <aside>
+    <h1>Skyglance</h1>
+    <p id="status" role="status">Loading…</p>
+    <input id="search" type="search" placeholder="Filter by callsign, type or country" aria-label="Filter flights">
+    <label>Radius <output id="radius-label"></output>
+      <input id="radius" type="range" min="25" max="2000" step="25">
+    </label>
+    <p class="hint">Click the map to move the search point.</p>
+    <section id="details" aria-live="polite" hidden></section>
+    <ul id="flights"></ul>
+  </aside>
+  <main id="map"></main>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="/static/app.js"></script>
+</body>
+</html>
